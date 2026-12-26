@@ -1,0 +1,509 @@
+:root {
+    --main-color: #087e8b;
+    --dark-color: #12343b;
+    --accent-color: #ffb703;
+    --bg-color: #f5f9fa;
+    --text-color: #333;
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow);
+}
+
+header h2 {
+    color: var(--main-color);
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-color);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--main-color);
+}
+
+#menuBtn {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+    background:
+        linear-gradient(rgba(0, 30, 40, 0.5), rgba(0, 30, 40, 0.6)),
+        url("images/高雄.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--dark-color);
+    transform: translateY(-3px);
+}
+
+.section {
+    padding: 80px 8%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: var(--dark-color);
+    margin-bottom: 15px;
+}
+
+.section > p {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #777;
+}
+
+#search {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 0 auto 20px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    padding: 8px 18px;
+    border: 1px solid var(--main-color);
+    background: white;
+    color: var(--main-color);
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.filters button.active,
+.filters button:hover {
+    background: var(--main-color);
+    color: white;
+}
+
+.spot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.spot-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.spot-card:hover {
+    transform: translateY(-6px);
+}
+
+.spot-card img {
+    height: 220px;
+}
+
+.spot-info {
+    padding: 20px;
+}
+
+.spot-info h3 {
+    color: var(--dark-color);
+    margin-bottom: 10px;
+}
+
+.spot-info p {
+    font-size: 14px;
+    color: #777;
+}
+
+.trip-section {
+    background: #eaf4f5;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.trip-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    box-shadow: var(--shadow);
+}
+
+.trip-card > img {
+    height: 250px;
+}
+
+.trip-card h3 {
+    font-size: 25px;
+    padding: 20px 25px 5px;
+    color: var(--dark-color);
+}
+
+.trip-card > p {
+    padding: 0 25px 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+.schedule {
+    padding: 0 25px;
+}
+
+.schedule div {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.schedule b {
+    color: var(--main-color);
+}
+
+.schedule p {
+    font-size: 14px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.choose-btn {
+    margin: 25px;
+    padding: 10px 20px;
+    border: none;
+    background: var(--main-color);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.choose-btn:hover {
+    background: var(--dark-color);
+}
+
+.night-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.night-grid article {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.night-grid img {
+    height: 220px;
+}
+
+.night-grid h3 {
+    padding: 20px 20px 5px;
+}
+
+.night-grid p {
+    padding: 0 20px 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+.planner-section {
+    background: #eaf4f5;
+}
+
+form {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+form > label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="date"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.checkbox-group label {
+    cursor: pointer;
+}
+
+.checkbox-group input {
+    accent-color: var(--main-color);
+}
+
+form .btn {
+    margin-top: 25px;
+}
+
+#result {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    color: var(--main-color);
+}
+
+footer {
+    background: var(--dark-color);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+dialog {
+    margin: auto;
+    border: none;
+    border-radius: 15px;
+    padding: 25px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: var(--shadow);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+dialog img {
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+dialog h3 {
+    margin-bottom: 10px;
+}
+
+#closeModal {
+    float: right;
+    border: none;
+    background: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#topBtn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--main-color);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.7s;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 1000px) {
+    .spot-grid,
+    .night-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    header h2 {
+        font-size: 17px;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .spot-grid,
+    .night-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-card h3 {
+        font-size: 22px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
+/* 行程景點圖片 */
+.schedule img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+/* 滑鼠移到圖片時 */
+.schedule img:hover {
+    transform: scale(1.02);
+}

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>港都漫遊｜高雄一日遊</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>港都漫遊 Kaohsiung Travel</h2>
+    <button id="menuBtn">☰</button>
+    <nav id="nav">
+        <a href="#home">首頁</a>
+        <a href="#spots">熱門景點</a>
+        <a href="#trips">一日行程</a>
+        <a href="#night">夜景推薦</a>
+        <a href="#planner">旅遊規劃</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>一起探索高雄港都魅力</h1>
+            <p>海景、文化、美食與夜景，安排一趟屬於你的高雄旅行。</p>
+            <a href="#trips" class="btn">探索行程</a>
+        </div>
+    </section>
+
+    <section class="section" id="spots">
+        <h2>高雄熱門景點</h2>
+        <p>搜尋喜歡的景點，探索高雄不同的風景。</p>
+
+        <input type="text" id="search" placeholder="搜尋景點名稱">
+
+        <div class="filters">
+            <button data-type="全部">全部</button>
+            <button data-type="海景">海景</button>
+            <button data-type="文化">文化</button>
+            <button data-type="城市">城市</button>
+        </div>
+
+        <div class="spot-grid" id="spotGrid"></div>
+    </section>
+
+    <section class="section trip-section" id="trips">
+        <h2>高雄一日遊行程</h2>
+        <p>兩條不同路線，帶你體驗高雄的魅力。</p>
+
+        <div class="trip-grid">
+
+            <article class="trip-card">
+                <h3>海景港灣之旅</h3>
+                <p>沿著高雄港旅行，欣賞海景、藝術與夕陽，適合喜歡拍照和散步的人。</p>
+
+                <div class="schedule">
+                    <div>
+                        <b>10:00 駁二藝術特區</b>
+                        <p>欣賞藝術裝置與特色展覽，感受文創氣氛。</p>
+                        <img src="images/駁二.jpg" alt="駁二藝術特區">
+                    </div>
+                    <div>
+                        <b>11:30 大港橋</b>
+                        <p>欣賞港灣景色，拍下高雄港的特色風景。</p>
+                        <img src="images/大港橋.jpg" alt="大港橋">
+                    </div>
+                    <div>
+                        <b>12:00 棧貳庫午餐</b>
+                        <p>享用午餐並逛逛港邊特色商店。</p>
+                        <img src="images/棧貳庫.jpg" alt="棧貳庫">
+                    </div>
+                    <div>
+                        <b>13:30 旗津老街</b>
+                        <p>搭渡輪前往旗津，品嚐海鮮與在地小吃。</p>
+                        <img src="images/旗津.jpg" alt="旗津老街">
+                    </div>
+                    <div>
+                        <b>15:30 旗津海岸公園</b>
+                        <p>沿著海岸散步，享受海風與自然景色。</p>
+                        <img src="images/旗津海岸.jpg" alt="旗津海岸公園">
+                    </div>
+                    <div>
+                        <b>16:30 西子灣</b>
+                        <p>欣賞夕陽落入海面的美景。</p>
+                        <img src="images/西子灣.jpg" alt="西子灣">
+                    </div>
+                    <div>
+                        <b>18:00 港灣夜景</b>
+                        <p>欣賞港口燈光與夜晚的城市風景。</p>
+                        <img src="images/港灣夜景.jpg" alt="港灣夜景">
+                    </div>
+                    <div>
+                        <b>19:00 行程結束</b>
+                        <p>結束愉快的海景旅行。</p>
+                    </div>
+                </div>
+
+                <button class="choose-btn" data-route="海景港灣之旅">選擇這條行程</button>
+            </article>
+
+            <article class="trip-card">
+                <h3>城市文化打卡之旅</h3>
+                <p>從歷史古城到現代建築，認識高雄的文化與城市風景。</p>
+
+                <div class="schedule">
+                    <div>
+                        <b>10:00 蓮池潭</b>
+                        <p>欣賞湖畔風景與龍虎塔等特色建築。</p>
+                        <img src="images/蓮池潭.jpg" alt="蓮池潭">
+                    </div>
+                    <div>
+                        <b>11:30 左營舊城</b>
+                        <p>探索古城歷史，認識高雄早期文化。</p>
+                        <img src="images/左營舊城.jpg" alt="左營舊城">
+                    </div>
+                    <div>
+                        <b>12:00 左營午餐</b>
+                        <p>品嚐在地美食，休息補充體力。</p>
+                        <img src="images/左營.jpg" alt="左營">
+                    </div>
+                    <div>
+                        <b>13:00 美麗島站</b>
+                        <p>欣賞光之穹頂的彩色玻璃藝術。</p>
+                        <img src="images/美麗島.jpg" alt="美麗島站">
+                    </div>
+                    <div>
+                        <b>14:30 中央公園</b>
+                        <p>在市中心綠地散步與休息。</p>
+                        <img src="images/中央公園.jpg" alt="中央公園">
+                    </div>
+                    <div>
+                        <b>16:00 高雄市立圖書館總館</b>
+                        <p>欣賞現代建築與綠意設計。</p>
+                        <img src="images/高雄市立圖書館總館.jpg" alt="高雄市立圖書館總館">
+                    </div>
+                    <div>
+                        <b>17:00 新灣區晚餐</b>
+                        <p>享用晚餐並欣賞港灣周邊景色。</p>
+                        <img src="images/新灣區晚餐.jpg" alt=新灣區晚餐">
+                    </div>
+                    <div>
+                        <b>18:00 壽山觀景台</b>
+                        <p>從高處欣賞高雄市區與夜景。</p>
+                        <img src="images/壽山觀景台.jpg" alt="壽山觀景台">
+                    </div>
+                    <div>
+                        <b>19:00 行程結束</b>
+                        <p>結束城市文化探索之旅。</p>
+                    </div>
+                </div>
+
+                <button class="choose-btn" data-route="城市文化打卡之旅">選擇這條行程</button>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section" id="night">
+        <h2>高雄夜景推薦</h2>
+
+        <div class="night-grid">
+            <article>
+                <img src="images/壽山夜景.jpg" alt="城市夜景">
+                <h3>壽山觀景台</h3>
+                <p>從高處欣賞高雄市區與港灣燈火。</p>
+            </article>
+
+            <article>
+                <img src="images/西子灣夜景.jpg" alt="海岸夕陽">
+                <h3>西子灣</h3>
+                <p>欣賞夕陽與海岸風景，享受浪漫氣氛。</p>
+            </article>
+
+            <article>
+                <img src="images/新灣區夜景.jpg" alt="城市夜晚">
+                <h3>高雄新灣區</h3>
+                <p>欣賞港灣建築與城市夜晚的燈光。</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section planner-section" id="planner">
+        <h2>規劃你的高雄旅程</h2>
+        <p>填寫旅遊資訊，安排自己的港都旅行。</p>
+
+        <form id="plannerForm">
+            <label for="name">姓名</label>
+            <input type="text" id="name" required placeholder="請輸入姓名">
+
+            <label for="date">旅遊日期</label>
+            <input type="date" id="date" required>
+
+            <label for="route">選擇行程</label>
+            <select id="route" required>
+                <option value="">請選擇行程</option>
+                <option>海景港灣之旅</option>
+                <option>城市文化打卡之旅</option>
+            </select>
+
+            <label for="people">旅遊人數</label>
+            <select id="people">
+                <option>1 人</option>
+                <option>2 人</option>
+                <option>3 人</option>
+                <option>4 人</option>
+                <option>5 人以上</option>
+            </select>
+
+            <label>喜歡的旅遊特色</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="interest" value="美食"> 美食</label>
+                <label><input type="checkbox" name="interest" value="拍照"> 拍照</label>
+                <label><input type="checkbox" name="interest" value="文化"> 文化</label>
+                <label><input type="checkbox" name="interest" value="海景"> 海景</label>
+                <label><input type="checkbox" name="interest" value="夜景"> 夜景</label>
+            </div>
+
+            <label for="message">其他需求</label>
+            <textarea id="message" rows="4" placeholder="輸入其他旅遊需求"></textarea>
+
+            <button type="submit" class="btn">送出規劃</button>
+        </form>
+
+        <div id="result"></div>
+    </section>
+</main>
+
+<footer>
+    <h3>港都漫遊 Kaohsiung Travel</h3>
+    <p>探索高雄・感受港都・留下美好回憶</p>
+</footer>
+
+<dialog id="spotModal">
+    <button id="closeModal">✕</button>
+    <img id="modalImage" src="" alt="">
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+</dialog>
+
+<button id="topBtn">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
